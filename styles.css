@@ -1,4 +1,12 @@
 body {
 color:darkgray;
 background-color:black;
+margin: 0px;
+}
+
+header {
+ border-bottom: solid 2px rgb(250, 3, 24);
+ padding: 20px;
+ font-size: 32px;
+ color: rgb(244, 7, 35);
 }
