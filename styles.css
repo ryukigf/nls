@@ -1,18 +1,18 @@
 body {
-color:darkgray;
+color:rgb(68, 4, 4);
 background-color:black;
 margin: 0px;
 }
 
 header {
- border-bottom: solid 2px rgb(250, 3, 24);
+ border-bottom: solid 2px rgb(164, 1, 14);
  padding: 20px;
  font-size: 32px;
  color: rgb(200, 4, 50);
 }
 
 section {
-    background: rgb(184,156,213);
+    background: rgb(128, 1, 9);
     padding-bottom: 80px;
     padding-top: 80px;
     display: flex;
